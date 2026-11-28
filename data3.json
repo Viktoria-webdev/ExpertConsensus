@@ -23,9 +23,14 @@
           "id": "damage-4",
           "name": "Тріщина в будівлі(балка)",
           "score": "4"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "3"
         }
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "id": "expert-2",
@@ -50,9 +55,14 @@
           "id": "damage-4",
           "name": "Тріщина в будівлі(балка)",
           "score": "2"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "3"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "expert-3",
@@ -77,6 +87,11 @@
           "id": "damage-4",
           "name": "Тріщина в будівлі(балка)",
           "score": "2"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "5"
         }
       ],
       "rank": 5
@@ -104,9 +119,14 @@
           "id": "damage-4",
           "name": "Тріщина в будівлі(балка)",
           "score": "3"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "5"
         }
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "id": "expert-5",
@@ -131,12 +151,17 @@
           "id": "damage-4",
           "name": "Тріщина в будівлі(балка)",
           "score": "1"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "5"
         }
       ],
       "rank": 1
     },
     {
-      "agreement": "0.075"
+      "agreement": "0.229"
     },
     {
       "data": [
@@ -163,9 +188,14 @@
               "id": "damage-4",
               "name": "Тріщина в будівлі(балка)",
               "score": "4"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "3"
             }
           ],
-          "rank": 3
+          "rank": 2
         },
         {
           "id": "expert-2",
@@ -190,6 +220,114 @@
               "id": "damage-4",
               "name": "Тріщина в будівлі(балка)",
               "score": "2"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "3"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "id": "expert-4",
+          "name": "Експерт 4",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "Тріщина в будівлі(цоколь)",
+              "score": "4"
+            },
+            {
+              "id": "damage-2",
+              "name": "Тріщина в будівлі(стіна)",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "Тріщина в будівлі(плита)",
+              "score": "3"
+            },
+            {
+              "id": "damage-4",
+              "name": "Тріщина в будівлі(балка)",
+              "score": "3"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "5"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "id": "expert-5",
+          "name": "Експерт 5",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "Тріщина в будівлі(цоколь)",
+              "score": "2"
+            },
+            {
+              "id": "damage-2",
+              "name": "Тріщина в будівлі(стіна)",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "Тріщина в будівлі(плита)",
+              "score": "3"
+            },
+            {
+              "id": "damage-4",
+              "name": "Тріщина в будівлі(балка)",
+              "score": "1"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "5"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "agreement": "0.155"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "id": "expert-1",
+          "name": "Експерт 1",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "Тріщина в будівлі(цоколь)",
+              "score": "3"
+            },
+            {
+              "id": "damage-2",
+              "name": "Тріщина в будівлі(стіна)",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "Тріщина в будівлі(плита)",
+              "score": "2"
+            },
+            {
+              "id": "damage-4",
+              "name": "Тріщина в будівлі(балка)",
+              "score": "4"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "3"
             }
           ],
           "rank": 2
@@ -217,9 +355,14 @@
               "id": "damage-4",
               "name": "Тріщина в будівлі(балка)",
               "score": "3"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "5"
             }
           ],
-          "rank": 4
+          "rank": 3
         },
         {
           "id": "expert-5",
@@ -244,12 +387,17 @@
               "id": "damage-4",
               "name": "Тріщина в будівлі(балка)",
               "score": "1"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "5"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.084"
+          "agreement": "0.191"
         }
       ]
     },
@@ -278,33 +426,11 @@
               "id": "damage-4",
               "name": "Тріщина в будівлі(балка)",
               "score": "4"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "id": "expert-2",
-          "name": "Експерт 2",
-          "damages": [
+            },
             {
-              "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "id": "damage-5",
+              "name": "пмлолл",
               "score": "3"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "4"
-            },
-            {
-              "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "2"
-            },
-            {
-              "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "2"
             }
           ],
           "rank": 2
@@ -332,107 +458,17 @@
               "id": "damage-4",
               "name": "Тріщина в будівлі(балка)",
               "score": "1"
+            },
+            {
+              "id": "damage-5",
+              "name": "пмлолл",
+              "score": "5"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.133"
-        }
-      ]
-    },
-    {
-      "data": [
-        {
-          "id": "expert-2",
-          "name": "Експерт 2",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
-              "score": "3"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "4"
-            },
-            {
-              "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "2"
-            },
-            {
-              "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "2"
-            }
-          ],
-          "rank": 2
-        },
-        {
-          "id": "expert-5",
-          "name": "Експерт 5",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
-              "score": "2"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "3"
-            },
-            {
-              "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "3"
-            },
-            {
-              "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "1"
-            }
-          ],
-          "rank": 1
-        },
-        {
-          "agreement": "0.400"
-        }
-      ]
-    },
-    {
-      "data": [
-        {
-          "id": "expert-5",
-          "name": "Експерт 5",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
-              "score": "2"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "3"
-            },
-            {
-              "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "3"
-            },
-            {
-              "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "1"
-            }
-          ],
-          "rank": 1
-        },
-        {
-          "agreement": "0.550"
+          "agreement": "0.170"
         }
       ]
     }
@@ -448,9 +484,9 @@
         2
       ],
       "sum": "13",
-      "vaga": "0.250",
-      "vidhulennya": "0.000",
-      "quardVidhulennya": "0.000"
+      "vaga": "0.178",
+      "vidhulennya": "-1.600",
+      "quardVidhulennya": "2.560"
     },
     "damage-2": {
       "name": "Тріщина в будівлі(стіна)",
@@ -462,9 +498,9 @@
         3
       ],
       "sum": "15",
-      "vaga": "0.288",
-      "vidhulennya": "2.000",
-      "quardVidhulennya": "4.000"
+      "vaga": "0.205",
+      "vidhulennya": "0.400",
+      "quardVidhulennya": "0.160"
     },
     "damage-3": {
       "name": "Тріщина в будівлі(плита)",
@@ -476,9 +512,9 @@
         3
       ],
       "sum": "12",
-      "vaga": "0.231",
-      "vidhulennya": "-1.000",
-      "quardVidhulennya": "1.000"
+      "vaga": "0.164",
+      "vidhulennya": "-2.600",
+      "quardVidhulennya": "6.760"
     },
     "damage-4": {
       "name": "Тріщина в будівлі(балка)",
@@ -490,12 +526,26 @@
         1
       ],
       "sum": "12",
-      "vaga": "0.231",
-      "vidhulennya": "-1.000",
-      "quardVidhulennya": "1.000"
+      "vaga": "0.164",
+      "vidhulennya": "-2.600",
+      "quardVidhulennya": "6.760"
     },
-    "SumAll": "52.00",
-    "sumQuardVidhulennya": "6.000"
+    "damage-5": {
+      "name": "пмлолл",
+      "scores": [
+        3,
+        3,
+        5,
+        5,
+        5
+      ],
+      "sum": "21",
+      "vaga": "0.288",
+      "vidhulennya": "6.400",
+      "quardVidhulennya": "40.960"
+    },
+    "SumAll": "73.00",
+    "sumQuardVidhulennya": "57.200"
   },
   "damageIte": [
     {
@@ -508,9 +558,9 @@
           2
         ],
         "sum": 12,
-        "vaga": "0.267",
-        "vidhulennya": "0.750",
-        "quardVidhulennya": "0.563"
+        "vaga": "0.197",
+        "vidhulennya": "-0.200",
+        "quardVidhulennya": "0.040"
       },
       "damage-2": {
         "name": "Тріщина в будівлі(стіна)",
@@ -521,9 +571,9 @@
           3
         ],
         "sum": 13,
-        "vaga": "0.289",
-        "vidhulennya": "1.750",
-        "quardVidhulennya": "3.063"
+        "vaga": "0.213",
+        "vidhulennya": "0.800",
+        "quardVidhulennya": "0.640"
       },
       "damage-3": {
         "name": "Тріщина в будівлі(плита)",
@@ -534,9 +584,9 @@
           3
         ],
         "sum": 10,
-        "vaga": "0.222",
-        "vidhulennya": "-1.250",
-        "quardVidhulennya": "1.563"
+        "vaga": "0.164",
+        "vidhulennya": "-2.200",
+        "quardVidhulennya": "4.840"
       },
       "damage-4": {
         "name": "Тріщина в будівлі(балка)",
@@ -547,64 +597,89 @@
           1
         ],
         "sum": 10,
-        "vaga": "0.222",
-        "vidhulennya": "-1.250",
-        "quardVidhulennya": "1.563"
+        "vaga": "0.164",
+        "vidhulennya": "-2.200",
+        "quardVidhulennya": "4.840"
       },
-      "SumAll": "45.00",
-      "sumQuardVidhulennya": "6.750"
+      "damage-5": {
+        "name": "пмлолл",
+        "scores": [
+          3,
+          3,
+          5,
+          5
+        ],
+        "sum": 16,
+        "vaga": "0.262",
+        "vidhulennya": "3.800",
+        "quardVidhulennya": "14.440"
+      },
+      "SumAll": "61.00",
+      "sumQuardVidhulennya": "24.800"
     },
     {
       "damage-1": {
         "name": "Тріщина в будівлі(цоколь)",
         "scores": [
           3,
-          3,
+          4,
           2
+        ],
+        "sum": 9,
+        "vaga": "0.191",
+        "vidhulennya": "-0.400",
+        "quardVidhulennya": "0.160"
+      },
+      "damage-2": {
+        "name": "Тріщина в будівлі(стіна)",
+        "scores": [
+          3,
+          3,
+          3
+        ],
+        "sum": 9,
+        "vaga": "0.191",
+        "vidhulennya": "-0.400",
+        "quardVidhulennya": "0.160"
+      },
+      "damage-3": {
+        "name": "Тріщина в будівлі(плита)",
+        "scores": [
+          2,
+          3,
+          3
         ],
         "sum": 8,
-        "vaga": "0.250",
-        "vidhulennya": "0.000",
-        "quardVidhulennya": "0.000"
-      },
-      "damage-2": {
-        "name": "Тріщина в будівлі(стіна)",
-        "scores": [
-          3,
-          4,
-          3
-        ],
-        "sum": 10,
-        "vaga": "0.313",
-        "vidhulennya": "2.000",
-        "quardVidhulennya": "4.000"
-      },
-      "damage-3": {
-        "name": "Тріщина в будівлі(плита)",
-        "scores": [
-          2,
-          2,
-          3
-        ],
-        "sum": 7,
-        "vaga": "0.219",
-        "vidhulennya": "-1.000",
-        "quardVidhulennya": "1.000"
+        "vaga": "0.170",
+        "vidhulennya": "-1.400",
+        "quardVidhulennya": "1.960"
       },
       "damage-4": {
         "name": "Тріщина в будівлі(балка)",
         "scores": [
           4,
-          2,
+          3,
           1
         ],
-        "sum": 7,
-        "vaga": "0.219",
-        "vidhulennya": "-1.000",
-        "quardVidhulennya": "1.000"
+        "sum": 8,
+        "vaga": "0.170",
+        "vidhulennya": "-1.400",
+        "quardVidhulennya": "1.960"
       },
-      "SumAll": "32.00",
-      "sumQuardVidhulennya": "6.000"
+      "damage-5": {
+        "name": "пмлолл",
+        "scores": [
+          3,
+          5,
+          5
+        ],
+        "sum": 13,
+        "vaga": "0.277",
+        "vidhulennya": "3.600",
+        "quardVidhulennya": "12.960"
+      },
+      "SumAll": "47.00",
+      "sumQuardVidhulennya": "17.200"
     },
     {
       "damage-1": {
@@ -614,20 +689,20 @@
           2
         ],
         "sum": 5,
-        "vaga": "0.250",
-        "vidhulennya": "0.000",
-        "quardVidhulennya": "0.000"
+        "vaga": "0.172",
+        "vidhulennya": "-0.800",
+        "quardVidhulennya": "0.640"
       },
       "damage-2": {
         "name": "Тріщина в будівлі(стіна)",
         "scores": [
-          4,
+          3,
           3
         ],
-        "sum": 7,
-        "vaga": "0.350",
-        "vidhulennya": "2.000",
-        "quardVidhulennya": "4.000"
+        "sum": 6,
+        "vaga": "0.207",
+        "vidhulennya": "0.200",
+        "quardVidhulennya": "0.040"
       },
       "damage-3": {
         "name": "Тріщина в будівлі(плита)",
@@ -636,67 +711,34 @@
           3
         ],
         "sum": 5,
-        "vaga": "0.250",
-        "vidhulennya": "0.000",
-        "quardVidhulennya": "0.000"
+        "vaga": "0.172",
+        "vidhulennya": "-0.800",
+        "quardVidhulennya": "0.640"
       },
       "damage-4": {
         "name": "Тріщина в будівлі(балка)",
         "scores": [
-          2,
+          4,
           1
         ],
-        "sum": 3,
-        "vaga": "0.150",
-        "vidhulennya": "-2.000",
-        "quardVidhulennya": "4.000"
+        "sum": 5,
+        "vaga": "0.172",
+        "vidhulennya": "-0.800",
+        "quardVidhulennya": "0.640"
       },
-      "SumAll": "20.00",
-      "sumQuardVidhulennya": "8.000"
-    },
-    {
-      "damage-1": {
-        "name": "Тріщина в будівлі(цоколь)",
+      "damage-5": {
+        "name": "пмлолл",
         "scores": [
-          2
+          3,
+          5
         ],
-        "sum": 2,
-        "vaga": "0.222",
-        "vidhulennya": "-0.250",
-        "quardVidhulennya": "0.063"
+        "sum": 8,
+        "vaga": "0.276",
+        "vidhulennya": "2.200",
+        "quardVidhulennya": "4.840"
       },
-      "damage-2": {
-        "name": "Тріщина в будівлі(стіна)",
-        "scores": [
-          3
-        ],
-        "sum": 3,
-        "vaga": "0.333",
-        "vidhulennya": "0.750",
-        "quardVidhulennya": "0.563"
-      },
-      "damage-3": {
-        "name": "Тріщина в будівлі(плита)",
-        "scores": [
-          3
-        ],
-        "sum": 3,
-        "vaga": "0.333",
-        "vidhulennya": "0.750",
-        "quardVidhulennya": "0.563"
-      },
-      "damage-4": {
-        "name": "Тріщина в будівлі(балка)",
-        "scores": [
-          1
-        ],
-        "sum": 1,
-        "vaga": "0.111",
-        "vidhulennya": "-1.250",
-        "quardVidhulennya": "1.563"
-      },
-      "SumAll": "9.00",
-      "sumQuardVidhulennya": "2.750"
+      "SumAll": "29.00",
+      "sumQuardVidhulennya": "6.800"
     }
   ]
 }

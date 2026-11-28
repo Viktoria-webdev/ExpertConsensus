@@ -27,10 +27,16 @@
           "name": "Тріщина в будівлі(балка)",
           "score": "0.41",
           "delta": "0.198"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "0.34",
+          "delta": "0.103"
         }
       ],
-      "averageDelta": "0.086",
-      "rank": 3
+      "averageDelta": "0.089",
+      "rank": 2
     },
     {
       "id": "expert-2",
@@ -59,10 +65,16 @@
           "name": "Тріщина в будівлі(балка)",
           "score": "0.12",
           "delta": "0.092"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "0.23",
+          "delta": "0.213"
         }
       ],
-      "averageDelta": "0.079",
-      "rank": 2
+      "averageDelta": "0.106",
+      "rank": 4
     },
     {
       "id": "expert-3",
@@ -91,9 +103,15 @@
           "name": "Тріщина в будівлі(балка)",
           "score": "0.22",
           "delta": "0.008"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "0.55",
+          "delta": "0.107"
         }
       ],
-      "averageDelta": "0.126",
+      "averageDelta": "0.122",
       "rank": 5
     },
     {
@@ -123,10 +141,16 @@
           "name": "Тріщина в будівлі(балка)",
           "score": "0.26",
           "delta": "0.048"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "0.54",
+          "delta": "0.097"
         }
       ],
-      "averageDelta": "0.107",
-      "rank": 4
+      "averageDelta": "0.105",
+      "rank": 3
     },
     {
       "id": "expert-5",
@@ -155,9 +179,15 @@
           "name": "Тріщина в будівлі(балка)",
           "score": "0.05",
           "delta": "0.162"
+        },
+        {
+          "id": "damage-5",
+          "name": "пмлолл",
+          "score": "0.555",
+          "delta": "0.112"
         }
       ],
-      "averageDelta": "0.073",
+      "averageDelta": "0.081",
       "rank": 1
     }
   ]

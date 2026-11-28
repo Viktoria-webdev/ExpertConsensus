@@ -2,8 +2,7 @@
   "dependencies": {
     "cors": "^2.8.6",
     "ejs": "^3.1.10",
-    "express": "^4.22.3",
-    "fs": "^0.0.1-security"
+    "express": "^4.22.3"
   },
   "name": "project_ind",
   "version": "1.0.0",
