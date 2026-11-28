@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="data:,">
+    <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/slick.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="info__table">
+        <div class="container">
+            <div class="tables">
+                <div class="wrapper">
+                    <div class="info-block">
+                        <h2 class="caption">Оцінки експертів про пошкодження</h2>
+                        <div class="table-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Експерти/Пошкодження</th>
+                                        <% for (let j = 0; j < data[0].damages.length; j++) { %>
+                                            <th><%= data[0].damages[j].name %></th>
+                                        <% } %>
+                                        <th>Компетенція</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <% for (let i = 0; i < data.length; i++) { %>
+                                        <tr>
+                                            <td class="Experts"><%= data[i].name %></td>
+                                            <% for (let j = 0; j < data[i].damages.length; j++) { %>
+                                                <td><%= data[i].damages[j].score %></td>
+                                            <% } %>
+                                            <% 
+                                                let rankClass = '';
+                                                if (data[i].rank <= 3) {
+                                                    rankClass = 'rank_normal';
+                                                } else if (data[i].rank <= 5) {
+                                                    rankClass = 'rank_good';
+                                                } else {
+                                                    rankClass = 'rank_bad';
+                                                }
+                                            %>
+                                            <td><label class="rank <%= rankClass %>"><%= data[i].rank %></label></td>
+                                        </tr>
+                                    <% } %>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="table-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Експерти/delta-пошкодження</th>
+                                        <% for (let j = 0; j < data[0].damages.length; j++) { %>
+                                            <th>delta-<%= j+1 %></th>
+                                        <% } %>
+                                        <th>Average Delta</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <% for (let i = 0; i < data.length; i++) { %>
+                                        <tr>
+                                            <td class="Experts"><%= data[i].name %></td>
+                                            <% for (let j = 0; j < data[i].damages.length; j++) { %>
+                                                <td><%= data[i].damages[j].delta %></td>
+                                            <% } %>
+                                            <td><%= data[i].averageDelta %></td>
+                                        </tr>
+                                    <% } %>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="header-result">
+                        <h2 class="caption">Результати </h2>
+                        <div class="add-info"><button class="btn">Завантажити результати</button></div>
+                        </div>
+                        <div class="table-table-result">
+                            <!-- Main Table Slider -->
+                            <div class="table-slider">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Експерти/Пошкодження</th>
+                                            <% if (newNormalizedData.length && newNormalizedData[0].damages) { %>
+                                                <% newNormalizedData[0].damages.forEach(damage => { %>
+                                                    <th><%= damage.name %></th>
+                                                <% }) %>
+                                            <% } %>
+                                            <th>Компетенція</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <% newNormalizedData.forEach(item => { %>
+                                            <% if (item.id) { %>
+                                                <tr>
+                                                    <td><%= item.name %></td>
+                                                    <% if (item.damages) { %>
+                                                        <% item.damages.forEach(damage => { %>
+                                                            <td><%= damage.score %></td>
+                                                        <% }) %>
+                                                    <% } %>
+                                                    <% 
+                                                        let rankClass = '';
+                                                        if (item.rank <= 3) {
+                                                            rankClass = 'rank_normal';
+                                                        } else if (item.rank <= 5) {
+                                                            rankClass = 'rank_good';
+                                                        } else {
+                                                            rankClass = 'rank_bad';
+                                                        }
+                                                    %>
+                                                    <td><label class="rank <%= rankClass %>"><%= item.rank %></label></td>
+                                                </tr>
+                                            <% } %>
+                                        <% }) %>
+                                    </tbody>
+                                </table>
+                            </div>
+                        
+                            <!-- Additional Table Sliders for Each Item -->
+                            <% newNormalizedData.forEach(item => { %>
+                                <% if (item.data) { %>
+                                    <div class="table-slider">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>Експерти/Пошкодження</th>
+                                                    <% if (item.data[0] && item.data[0].damages) { %>
+                                                        <% item.data[0].damages.forEach(damage => { %>
+                                                            <th><%= damage.name %></th>
+                                                        <% }) %>
+                                                    <% } %>
+                                                    <th>Компетенція</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <% for (let i = 0; i < item.data.length - 1; i++) { %> <!-- Loop excluding last item -->
+                                                    <tr>
+                                                        <td class="Experts"><%= item.data[i].name %></td>
+                                                        <% if (item.data[i].damages) { %>
+                                                            <% item.data[i].damages.forEach(damage => { %>
+                                                                <td><%= damage.score %></td>
+                                                            <% }) %>
+                                                        <% } %>
+                                                        <% 
+                                                            let rankClass = '';
+                                                            if (item.data[i].rank <= 3) {
+                                                                rankClass = 'rank_normal';
+                                                            } else if (item.data[i].rank <= 5) {
+                                                                rankClass = 'rank_good';
+                                                            } else {
+                                                                rankClass = 'rank_bad';
+                                                            }
+                                                        %>
+                                                        <td><label class="rank <%= rankClass %>"><%= item.data[i].rank %></label></td>
+                                                    </tr>
+                                                <% } %>                                                
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                <% } %>
+                            <% }) %>
+                        </div>
+                        
+                        <div class="agreement-result">
+                        <% newNormalizedData.forEach(item => { %>
+                            <% if (item.agreement) { %>
+                                <div class="Agreement">
+                                    <p>Узгодженість : <%= item.agreement %></p>
+                                </div>
+                            <% } %>
+                        
+                            <% if (Array.isArray(item.data)) { %>
+                                <% item.data.forEach(innerItem => { %>
+                                    <% if (innerItem.agreement) { %> <!-- Проверка на наличие значения -->
+                                        <div class="Agreement">
+                                            <p>Узгодженість: <%= innerItem.agreement %></p>
+                                        </div>
+                                    <% } %>
+                                <% }) %>
+                            <% } %>
+                            <% }) %> 
+                        </div>
+                        <div class="table-result"> 
+                            <div class="slider-result">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Пошкодження</th>
+                                            <th>Оцінки</th>
+                                            <th>Квадрат відхилення</th>
+                                            <th>Вага</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <% for (let damageId in damageScores) { %>
+                                            <%  if (damageScores.hasOwnProperty(damageId) && damageId !== 'SumAll' && damageId !== 'sumQuardVidhulennya' &&  damageId!=="AveSumAll") { %>
+                                            <tr>
+                                                <td><%= damageScores[damageId].name %></td>
+                                                <td><%= damageScores[damageId].sum %></td>
+                                                <td><%= damageScores[damageId].quardVidhulennya %></td>
+                                                <td><%= damageScores[damageId].vaga %></td>
+                                            </tr>
+                                        <% }} %>
+                                    </tbody>
+                                </table>
+                            </div>                                                  
+                            <% for (let i = 0; i < damageIte.length; i++) { %>
+                                <div class="slider-result">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Пошкодження</th>
+                                                <th>Оцінки</th>
+                                                <th>Квадрат відхилення</th>
+                                                <th>Вага</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <% for (let damageId in damageIte[i]) { %>
+                                                <%if (damageId !== 'SumAll' && damageId !== 'sumQuardVidhulennya'&&  damageId!=="AveSumAll") { %>
+                                                <tr>
+                                                    <td><%= damageIte[i][damageId].name %></td>
+                                                    <td><%= damageIte[i][damageId].sum %></td>
+                                                    <td><%= damageIte[i][damageId].quardVidhulennya %></td>
+                                                    <td><%= damageIte[i][damageId].vaga %></td>
+                                                </tr>
+                                            <% }} %>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            <% } %>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/slick.min.js"></script>
+    <script>
+        $(function() {
+    $('.table-result').slick({
+        arrows: false,
+        dots: true,
+        infinite: false,
+        asNavFor: '.agreement-result, .table-table-result',
+        customPaging: function(slider, i) {
+            return `<button>${i + 1}</button>`;  
+        }
+    });
+
+    $('.agreement-result').slick({
+        arrows: false,
+        asNavFor: '.table-result'
+    });
+    $('.table-table-result').slick({
+        arrows: false,
+        asNavFor: '.table-result' 
+    });
+});
+    </script>
+    <script>
+            document.querySelector('.btn').addEventListener('click', () => {
+        window.location.href = '/download'; 
+    });
+    </script>
+</body>
+</html>
+
+
