@@ -188,7 +188,7 @@ button {
     width: 100%;
 }
 .table-table {
-    max-height: 560px;  
+    max-height: 500px;  
     overflow: scroll;
     scroll-behavior: smooth;
     scrollbar-width: thin;          /* "auto" или "thin" */
