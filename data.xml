@@ -1,33 +1,32 @@
 <experts>
-    <expert name="Експерт 1">
-        <damage name="Тріщина в будівлі(цоколь)" score="0.26" />
-        <damage name="Тріщина в будівлі(стіна)" score="0.31" />
-        <damage name="Тріщина в будівлі(плита)" score="0.11" />
-        <damage name="Тріщина в будівлі(балка)" score="0.41" />
+    <expert name="Expert 1">
+        <damage name="Crack in the building (foundation)" score="0.26" />
+        <damage name="Crack in the building (wall)" score="0.31" />
+        <damage name="Crack in the building (slab)" score="0.11" />
+        <damage name="Crack in the building (beam)" score="0.41" />
     </expert>
-    <expert name="Експерт 2">
-        <damage name="Тріщина в будівлі(цоколь)" score="0.31" />
-        <damage name="Тріщина в будівлі(стіна)" score="0.42" />
-        <damage name="Тріщина в будівлі(плита)" score="0.21" />
-        <damage name="Тріщина в будівлі(балка)" score="0.12" />
+    <expert name="Expert 2">
+        <damage name="Crack in the building (foundation)" score="0.31" />
+        <damage name="Crack in the building (wall)" score="0.42" />
+        <damage name="Crack in the building (slab)" score="0.21" />
+        <damage name="Crack in the building (beam)" score="0.12" />
     </expert>
-    <expert name="Експерт 3">
-        <damage name="Тріщина в будівлі(цоколь)" score="0.02" />
-        <damage name="Тріщина в будівлі(стіна)" score="0.09" />
-        <damage name="Тріщина в будівлі(плита)" score="0.11" />
-        <damage name="Тріщина в будівлі(балка)" score="0.22" />
+    <expert name="Expert 3">
+        <damage name="Crack in the building (foundation)" score="0.02" />
+        <damage name="Crack in the building (wall)" score="0.09" />
+        <damage name="Crack in the building (slab)" score="0.11" />
+        <damage name="Crack in the building (beam)" score="0.22" />
     </expert>
-        <expert name="Експерт 4">
-        <damage name="Тріщина в будівлі(цоколь)" score="0.44" />
-        <damage name="Тріщина в будівлі(стіна)" score="0.23" />
-        <damage name="Тріщина в будівлі(плита)" score="0.34" />
-        <damage name="Тріщина в будівлі(балка)" score="0.26" />
+    <expert name="Expert 4">
+        <damage name="Crack in the building (foundation)" score="0.44" />
+        <damage name="Crack in the building (wall)" score="0.23" />
+        <damage name="Crack in the building (slab)" score="0.34" />
+        <damage name="Crack in the building (beam)" score="0.26" />
     </expert>
-        <expert name="Експерт 5">
-        <damage name="Тріщина в будівлі(цоколь)" score="0.18" />
-        <damage name="Тріщина в будівлі(стіна)" score="0.31" />
-        <damage name="Тріщина в будівлі(плита)" score="0.23" />
-        <damage name="Тріщина в будівлі(балка)" score="0.05" />
+    <expert name="Expert 5">
+        <damage name="Crack in the building (foundation)" score="0.18" />
+        <damage name="Crack in the building (wall)" score="0.31" />
+        <damage name="Crack in the building (slab)" score="0.23" />
+        <damage name="Crack in the building (beam)" score="0.05" />
     </expert>
 </experts>
-

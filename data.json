@@ -2,192 +2,162 @@
   "data": [
     {
       "id": "expert-1",
-      "name": "Експерт 1",
+      "name": "Expert 1",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "0.26",
           "delta": "0.018"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "0.31",
           "delta": "0.038"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "0.11",
           "delta": "0.090"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "0.41",
           "delta": "0.198"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "0.34",
-          "delta": "0.103"
         }
       ],
-      "averageDelta": "0.089",
-      "rank": 2
+      "averageDelta": "0.086",
+      "rank": 3
     },
     {
       "id": "expert-2",
-      "name": "Експерт 2",
+      "name": "Expert 2",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "0.31",
           "delta": "0.068"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "0.42",
           "delta": "0.148"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "0.21",
           "delta": "0.010"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "0.12",
           "delta": "0.092"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "0.23",
-          "delta": "0.213"
         }
       ],
-      "averageDelta": "0.106",
-      "rank": 4
+      "averageDelta": "0.079",
+      "rank": 2
     },
     {
       "id": "expert-3",
-      "name": "Експерт 3",
+      "name": "Expert 3",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "0.02",
           "delta": "0.222"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "0.09",
           "delta": "0.182"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "0.11",
           "delta": "0.090"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "0.22",
           "delta": "0.008"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "0.55",
-          "delta": "0.107"
         }
       ],
-      "averageDelta": "0.122",
+      "averageDelta": "0.126",
       "rank": 5
     },
     {
       "id": "expert-4",
-      "name": "Експерт 4",
+      "name": "Expert 4",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "0.44",
           "delta": "0.198"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "0.23",
           "delta": "0.042"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "0.34",
           "delta": "0.140"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "0.26",
           "delta": "0.048"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "0.54",
-          "delta": "0.097"
         }
       ],
-      "averageDelta": "0.105",
-      "rank": 3
+      "averageDelta": "0.107",
+      "rank": 4
     },
     {
       "id": "expert-5",
-      "name": "Експерт 5",
+      "name": "Expert 5",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "0.18",
           "delta": "0.062"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "0.31",
           "delta": "0.038"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "0.23",
           "delta": "0.030"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "0.05",
           "delta": "0.162"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "0.555",
-          "delta": "0.112"
         }
       ],
-      "averageDelta": "0.081",
+      "averageDelta": "0.073",
       "rank": 1
     }
   ]

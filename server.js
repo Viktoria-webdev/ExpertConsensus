@@ -26,10 +26,10 @@ app.post('/save-data', async (req, res) => {
             path.join(__dirname, 'data.json'),
             JSON.stringify(payload, null, 2)
         ); 
-        res.status(200).json({ message: 'Дані успішно збережено' }); 
+        res.status(200).json({ message: 'Data saved successfully' }); 
     } catch (err) {
-        console.error('Помилка при записі:', err);
-        res.status(500).json({ message: 'Помилка при збереженні даних' });
+        console.error('Write error:', err);
+        res.status(500).json({ message: 'Error saving data' });
     }
 });
 
@@ -42,10 +42,10 @@ app.post('/iteration-data', async (req, res) => {
             path.join(__dirname, 'data3.json'),
             JSON.stringify(save, null, 2)
         ); 
-        res.status(200).json({ message: 'Дані успішно збережено' });
+        res.status(200).json({ message: 'Data saved successfully' });
     } catch (err) {
-        console.error('Помилка при записі:', err);
-        res.status(500).json({ message: 'Помилка при збереженні даних' });
+        console.error('Write error:', err);
+        res.status(500).json({ message: 'Error saving data' });
     }
 });
 
@@ -57,7 +57,7 @@ async function getData() {
         ); 
         return JSON.parse(data); 
     } catch (err) {
-        console.error('Помилка при читанні файлу:', err);
+        console.error('Error reading the file', err);
         return null; 
     }
 }
@@ -70,7 +70,7 @@ async function getAgreementData2() {
         ); 
         return JSON.parse(data); 
     } catch (err) {
-        console.error('Помилка при читанні файлу data3.json:', err);
+        console.error('Error reading the data3.json file', err);
         return null;
     }
 }
@@ -93,7 +93,7 @@ app.get('/result', async (req, res) => {
             newNormalizedData: resultData.newNormalizedData
         });
     } else {
-        res.status(500).send('Не вдалося отримати дані');
+        res.status(500).send('Failed to retrieve data');
     }
 });
 
@@ -109,5 +109,5 @@ app.get('/download', (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Сервер працює на http://localhost:${PORT}`);
+    console.log(`${PORT}`);
 });

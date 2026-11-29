@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    ExpertConsensus
     <link rel="icon" href="data:,">
     <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
@@ -16,16 +16,16 @@
             <div class="tables">
                 <div class="wrapper">
                     <div class="info-block">
-                        <h2 class="caption">Оцінки експертів про пошкодження</h2>
+                        <h2 class="caption">Expert assessments of building damage</h2>
                         <div class="table-table">
                             <table>
                                 <thead>
                                     <tr>
-                                        <th>Експерти/Пошкодження</th>
+                                        <th>Experts/Damage</th>
                                         <% for (let j = 0; j < data[0].damages.length; j++) { %>
                                             <th><%= data[0].damages[j].name %></th>
                                         <% } %>
-                                        <th>Компетенція</th>
+                                        <th>Competence</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -55,7 +55,7 @@
                             <table>
                                 <thead>
                                     <tr>
-                                        <th>Експерти/delta-пошкодження</th>
+                                        <th>Experts/delta-Damage</th>
                                         <% for (let j = 0; j < data[0].damages.length; j++) { %>
                                             <th>delta-<%= j+1 %></th>
                                         <% } %>
@@ -76,8 +76,8 @@
                             </table>
                         </div>
                         <div class="header-result">
-                        <h2 class="caption">Результати </h2>
-                        <div class="add-info"><button class="btn">Завантажити результати</button></div>
+                        <h2 class="caption">Results </h2>
+                        <div class="add-info"><button class="btn">Download results</button></div>
                         </div>
                         <div class="table-table-result">
                             <!-- Main Table Slider -->
@@ -85,13 +85,13 @@
                                 <table>
                                     <thead>
                                         <tr>
-                                            <th>Експерти/Пошкодження</th>
+                                            <th>Experts/Damage</th>
                                             <% if (newNormalizedData.length && newNormalizedData[0].damages) { %>
                                                 <% newNormalizedData[0].damages.forEach(damage => { %>
                                                     <th><%= damage.name %></th>
                                                 <% }) %>
                                             <% } %>
-                                            <th>Компетенція</th>
+                                            <th>Competence</th>
                                         </tr>
                                     </thead>
                                     <tbody>
@@ -129,13 +129,13 @@
                                         <table>
                                             <thead>
                                                 <tr>
-                                                    <th>Експерти/Пошкодження</th>
+                                                    <th>Experts/Damage</th>
                                                     <% if (item.data[0] && item.data[0].damages) { %>
                                                         <% item.data[0].damages.forEach(damage => { %>
                                                             <th><%= damage.name %></th>
                                                         <% }) %>
                                                     <% } %>
-                                                    <th>Компетенція</th>
+                                                    <th>Competence</th>
                                                 </tr>
                                             </thead>
                                             <tbody>
@@ -171,7 +171,7 @@
                         <% newNormalizedData.forEach(item => { %>
                             <% if (item.agreement) { %>
                                 <div class="Agreement">
-                                    <p>Узгодженість : <%= item.agreement %></p>
+                                    <p>Consistency : <%= item.agreement %></p>
                                 </div>
                             <% } %>
                         
@@ -179,7 +179,7 @@
                                 <% item.data.forEach(innerItem => { %>
                                     <% if (innerItem.agreement) { %> <!-- Проверка на наличие значения -->
                                         <div class="Agreement">
-                                            <p>Узгодженість: <%= innerItem.agreement %></p>
+                                            <p>Consistency: <%= innerItem.agreement %></p>
                                         </div>
                                     <% } %>
                                 <% }) %>
@@ -191,10 +191,10 @@
                                 <table>
                                     <thead>
                                         <tr>
-                                            <th>Пошкодження</th>
-                                            <th>Оцінки</th>
-                                            <th>Квадрат відхилення</th>
-                                            <th>Вага</th>
+                                            <th>Damage</th>
+                                            <th>Scores</th>
+                                            <th>Squared Deviation</th>
+                                            <th>Weight</th>
                                         </tr>
                                     </thead>
                                     <tbody>
@@ -215,10 +215,10 @@
                                     <table>
                                         <thead>
                                             <tr>
-                                                <th>Пошкодження</th>
-                                                <th>Оцінки</th>
-                                                <th>Квадрат відхилення</th>
-                                                <th>Вага</th>
+                                                <th>Damage</th>
+                                                <th>Scores</th>
+                                                <th>Squared Deviation</th>
+                                                <th>Weight</th>
                                             </tr>
                                         </thead>
                                         <tbody>

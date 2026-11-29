@@ -27,15 +27,15 @@ function addExpert(event) {
             const input = document.createElement("input");
             input.type = "text";
             input.className = "expert";
-            input.placeholder = "Введіть експерта";
+            input.placeholder = "Enter an expert";
             input.setAttribute("id", "expert-" + expertCount);
             newCell.appendChild(input);
         } else {
             const input = document.createElement("input");
             input.type = "text";
             input.className = "score";
-            input.placeholder = "Оцінка";
-            input.setAttribute("id", `score-expert-${expertCount}-damage-${index - 1}`); // Призначаємо унікальний id для оцінки
+            input.placeholder = "Assessment";
+            input.setAttribute("id", `score-expert-${expertCount}-damage-${index - 1}`); // Призначаємо унікальний id для Scores
             input.setAttribute("oninput","validateAndReplaceComma(this)");
             newCell.appendChild(input);
         }
@@ -64,8 +64,8 @@ function addDamages(event) {
     const damageInput = document.createElement("input");
     damageInput.type = "text";
     damageInput.className = "damage";
-    damageInput.placeholder = "Введіть пошкодження";
-    damageInput.setAttribute("id", "damage-" + (table.querySelectorAll(".damage").length + 1)); // Призначаємо унікальний ID для пошкодження
+    damageInput.placeholder = "Enter the damage";
+    damageInput.setAttribute("id", "damage-" + (table.querySelectorAll(".damage").length + 1)); // Призначаємо унікальний ID для Damage
     damageCell.appendChild(damageInput);
     newRow.appendChild(damageCell);
 
@@ -76,8 +76,8 @@ function addDamages(event) {
         const scoreInput = document.createElement("input");
         scoreInput.type = "text";
         scoreInput.className = "score";
-        scoreInput.placeholder = "Оцінка";
-        scoreInput.setAttribute("id", `score-expert-${index + 1}-damage-${table.querySelectorAll(".damage").length + 1}`); // Призначаємо унікальний id для оцінки
+        scoreInput.placeholder = "Assessment";
+        scoreInput.setAttribute("id", `score-expert-${index + 1}-damage-${table.querySelectorAll(".damage").length + 1}`); // Призначаємо унікальний id для Scores
         scoreInput.setAttribute("oninput","validateAndReplaceComma(this)");
         scoreCell.appendChild(scoreInput);
         newRow.appendChild(scoreCell);
@@ -166,7 +166,7 @@ document.getElementById('xmlFileInput').addEventListener('change', function(even
                 const expertName = experts[i].getAttribute("name");
                 const expertHeader = document.createElement("td");
                 expertHeader.classList.add("experts");
-                expertHeader.innerHTML = `<input type="text" class="expert" id="expert-${i + 1}" value="${expertName}" placeholder="Введіть експерта" readonly>`;
+                expertHeader.innerHTML = `<input type="text" class="expert" id="expert-${i + 1}" value="${expertName}" placeholder="Enter an expert" readonly>`;
                 headerRow.appendChild(expertHeader);
             }
             tbody.appendChild(headerRow); // Добавляем заголовок экспертов
@@ -184,7 +184,7 @@ document.getElementById('xmlFileInput').addEventListener('change', function(even
 
                 // Ячейка с названием повреждения
                 const damageNameCell = document.createElement("td");
-                damageNameCell.innerHTML = `<input type="text" class="damage" id="damage-${damageIndex}" value="${damageName}" placeholder="Введіть пошкодження" readonly>`;
+                damageNameCell.innerHTML = `<input type="text" class="damage" id="damage-${damageIndex}" value="${damageName}" placeholder="Enter the damage" readonly>`;
                 damageRow.appendChild(damageNameCell);
 
                 // Добавляем ячейки с оценками для каждого эксперта
@@ -201,7 +201,7 @@ document.getElementById('xmlFileInput').addEventListener('change', function(even
 
                     const scoreCell = document.createElement("td");
                     scoreCell.classList.add("scores");
-                    scoreCell.innerHTML = `<input type="text" class="score" id="score-expert-${i + 1}-damage-${damageIndex}" value="${score}" placeholder="Оцінка" oninput="validateAndReplaceComma(this)" readonly>`;
+                    scoreCell.innerHTML = `<input type="text" class="score" id="score-expert-${i + 1}-damage-${damageIndex}" value="${score}" placeholder="Assessment" oninput="validateAndReplaceComma(this)" readonly>`;
                     damageRow.appendChild(scoreCell);
                 }
 

@@ -21,24 +21,24 @@ async function saveData(event) {
         // Проходимо по кожному пошкодженню
         for (let j = 0; j < damages.length; j++) {
             let scoreInput = document.querySelector(
-                `#score-expert-${expertId}-damage-${j + 1}` // Знаходимо відповідний input оцінки
+                `#score-expert-${expertId}-damage-${j + 1}` // Знаходимо відповідний input Scores
             );
 
             if (!scoreInput) {
-                throw new Error(`Не знайдено поле оцінки для експерта ${expertId}`);
+                throw new Error(`The Scores field for the expert was not found ${expertId}`);
             }
 
             let scoreValue = scoreInput.value.replace(",", '.');
 
             if (scoreValue.trim() === "" || !Number.isFinite(Number(scoreValue))) {
-                alert("Перевірте, чи всі оцінки введені правильно.");
+                alert("Check whether all scores have been entered correctly.");
                 return;
             }
 
             expertData.damages.push({
                 id: damages[j].id,
-                name: damages[j].value,  // Ім'я пошкодження
-                score: scoreValue || "0"  // Оцінка або значення за замовчуванням
+                name: damages[j].value,  // Ім'я Damage
+                score: scoreValue || "0"  // Assessment або значення за замовчуванням
             });
         }
 
@@ -57,8 +57,8 @@ async function saveData(event) {
 
         window.location.href = '/result';
     } catch (error) {
-        console.error('Помилка збереження:', error);
-        alert('Не вдалося зберегти дані. Спробуйте ще раз.');
+        console.error('Save error:', error);
+        alert('Failed to save data. Please try again.');
     }
 
     return data; 
@@ -74,7 +74,7 @@ function server(url, payload) {
     })
     .then(response => {
         if (!response.ok) {
-            throw new Error('Сервер повернув помилку');
+            throw new Error('The server returned an error');
         }
 
         return response.json();
@@ -98,7 +98,7 @@ function MathResult(damageScores) {
     let sumQuardVidhulennya=0;
 
     for (let damageId of damageKeys) {
-        let sum = parseFloat(damageScores[damageId].sum); // Отримуємо суму для кожного пошкодження
+        let sum = parseFloat(damageScores[damageId].sum); // Отримуємо суму для кожного Damage
         
         let vaga = sum / SumAll; // Обчислюємо вагу
         damageScores[damageId].vaga = vaga.toFixed(3); // Записуємо вагу
@@ -106,7 +106,7 @@ function MathResult(damageScores) {
         let vidhulennya = sum - AveSumAll; // Обчислюємо відхилення від середньої суми
         damageScores[damageId].vidhulennya = vidhulennya.toFixed(3); // Записуємо відхилення
         let quardVidhulennya = vidhulennya*vidhulennya;
-        damageScores[damageId].quardVidhulennya = quardVidhulennya.toFixed(3); // Записуємо квадрат відхилення
+        damageScores[damageId].quardVidhulennya = quardVidhulennya.toFixed(3); // Записуємо Squared Deviation
         sumQuardVidhulennya += quardVidhulennya;
     }
 
@@ -182,7 +182,7 @@ function iteration(data){
         });
     });
     
-    // Розраховуємо суму для кожного пошкодження і додаємо до damageScores
+    // Розраховуємо суму для кожного Damage і додаємо до damageScores
     for (let damageId in damageScores) {
         let scores = damageScores[damageId].scores;
         let sum = scores.reduce((total, score) => total + score, 0); // Сума всіх оцінок
@@ -304,14 +304,14 @@ function k(newIteration, damageIte) {
 }
 
 function mathData(data) {
-    let damageScores = {}; // Об'єкт для збереження масивів оцінок для кожного пошкодження
+    let damageScores = {}; // Об'єкт для збереження масивів оцінок для кожного Damage
 
     // Проходимо по кожному експерту
     data.forEach(expert => {
         expert.damages.forEach(damage => {
             let score = parseFloat(damage.score); // Конвертуємо оцінку в число
 
-            // Якщо масиву для цього типу пошкодження ще немає, створюємо його
+            // Якщо масиву для цього типу Damage ще немає, створюємо його
             if (!damageScores[damage.id]) {
                 damageScores[damage.id] = {
                     scores: [], // Масив оцінок
@@ -324,7 +324,7 @@ function mathData(data) {
         });
     });
 
-    // Розраховуємо середнє значення для кожного пошкодження і додаємо до damageScores
+    // Розраховуємо середнє значення для кожного Damage і додаємо до damageScores
     for (let damageId in damageScores) {
         let scores = damageScores[damageId].scores;
         let sum = scores.reduce((total, score) => total + score, 0); // Сума всіх оцінок
@@ -341,10 +341,10 @@ function assignRanksByAverageDelta(data, damageScores) {
         let AVG = 0;
 
         expert.damages.forEach(damage => {
-            const average = parseFloat(damageScores[damage.id].average); // Середнє значення для цього пошкодження
+            const average = parseFloat(damageScores[damage.id].average); // Середнє значення для цього Damage
             
             let delta = Math.abs(parseFloat(damage.score) - average); // Обчислюємо різницю між оцінкою і середнім значенням
-            damage.delta = delta.toFixed(3); // Записуємо delta безпосередньо в об'єкт пошкодження
+            damage.delta = delta.toFixed(3); // Записуємо delta безпосередньо в об'єкт Damage
             AVG += delta;
         });
         

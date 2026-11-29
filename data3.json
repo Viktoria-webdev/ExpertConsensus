@@ -2,299 +2,254 @@
   "newNormalizedData": [
     {
       "id": "expert-1",
-      "name": "Експерт 1",
+      "name": "Expert 1",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "3"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "3"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "2"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
+          "score": "4"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "expert-2",
+      "name": "Expert 2",
+      "damages": [
+        {
+          "id": "damage-1",
+          "name": "Crack in the building (foundation)",
+          "score": "3"
+        },
+        {
+          "id": "damage-2",
+          "name": "Crack in the building (wall)",
           "score": "4"
         },
         {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "3"
+          "id": "damage-3",
+          "name": "Crack in the building (slab)",
+          "score": "2"
+        },
+        {
+          "id": "damage-4",
+          "name": "Crack in the building (beam)",
+          "score": "2"
         }
       ],
       "rank": 2
     },
     {
-      "id": "expert-2",
-      "name": "Експерт 2",
-      "damages": [
-        {
-          "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
-          "score": "3"
-        },
-        {
-          "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
-          "score": "4"
-        },
-        {
-          "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
-          "score": "2"
-        },
-        {
-          "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
-          "score": "2"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "3"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "id": "expert-3",
-      "name": "Експерт 3",
+      "name": "Expert 3",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "1"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "2"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "2"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "2"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "5"
         }
       ],
       "rank": 5
     },
     {
       "id": "expert-4",
-      "name": "Експерт 4",
+      "name": "Expert 4",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "4"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "3"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "3"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "3"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "5"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "expert-5",
-      "name": "Експерт 5",
+      "name": "Expert 5",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Тріщина в будівлі(цоколь)",
+          "name": "Crack in the building (foundation)",
           "score": "2"
         },
         {
           "id": "damage-2",
-          "name": "Тріщина в будівлі(стіна)",
+          "name": "Crack in the building (wall)",
           "score": "3"
         },
         {
           "id": "damage-3",
-          "name": "Тріщина в будівлі(плита)",
+          "name": "Crack in the building (slab)",
           "score": "3"
         },
         {
           "id": "damage-4",
-          "name": "Тріщина в будівлі(балка)",
+          "name": "Crack in the building (beam)",
           "score": "1"
-        },
-        {
-          "id": "damage-5",
-          "name": "пмлолл",
-          "score": "5"
         }
       ],
       "rank": 1
     },
     {
-      "agreement": "0.229"
+      "agreement": "0.048"
     },
     {
       "data": [
         {
           "id": "expert-1",
-          "name": "Експерт 1",
+          "name": "Expert 1",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "name": "Crack in the building (foundation)",
               "score": "3"
             },
             {
               "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
+              "name": "Crack in the building (wall)",
               "score": "3"
             },
             {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
+              "name": "Crack in the building (slab)",
               "score": "2"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
+              "name": "Crack in the building (beam)",
+              "score": "4"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "id": "expert-2",
+          "name": "Expert 2",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "Crack in the building (foundation)",
+              "score": "3"
+            },
+            {
+              "id": "damage-2",
+              "name": "Crack in the building (wall)",
               "score": "4"
             },
             {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "3"
+              "id": "damage-3",
+              "name": "Crack in the building (slab)",
+              "score": "2"
+            },
+            {
+              "id": "damage-4",
+              "name": "Crack in the building (beam)",
+              "score": "2"
             }
           ],
           "rank": 2
         },
         {
-          "id": "expert-2",
-          "name": "Експерт 2",
+          "id": "expert-4",
+          "name": "Expert 4",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
-              "score": "3"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
+              "name": "Crack in the building (foundation)",
               "score": "4"
             },
             {
+              "id": "damage-2",
+              "name": "Crack in the building (wall)",
+              "score": "3"
+            },
+            {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "2"
+              "name": "Crack in the building (slab)",
+              "score": "3"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "2"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
+              "name": "Crack in the building (beam)",
               "score": "3"
             }
           ],
           "rank": 4
         },
         {
-          "id": "expert-4",
-          "name": "Експерт 4",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
-              "score": "4"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "3"
-            },
-            {
-              "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "3"
-            },
-            {
-              "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "3"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "5"
-            }
-          ],
-          "rank": 3
-        },
-        {
           "id": "expert-5",
-          "name": "Експерт 5",
+          "name": "Expert 5",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "name": "Crack in the building (foundation)",
               "score": "2"
             },
             {
               "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
+              "name": "Crack in the building (wall)",
               "score": "3"
             },
             {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
+              "name": "Crack in the building (slab)",
               "score": "3"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
+              "name": "Crack in the building (beam)",
               "score": "1"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "5"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.155"
+          "agreement": "0.084"
         }
       ]
     },
@@ -302,180 +257,155 @@
       "data": [
         {
           "id": "expert-1",
-          "name": "Експерт 1",
+          "name": "Expert 1",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "name": "Crack in the building (foundation)",
               "score": "3"
             },
             {
               "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
+              "name": "Crack in the building (wall)",
               "score": "3"
             },
             {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
+              "name": "Crack in the building (slab)",
               "score": "2"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
+              "name": "Crack in the building (beam)",
               "score": "4"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "3"
-            }
-          ],
-          "rank": 2
-        },
-        {
-          "id": "expert-4",
-          "name": "Експерт 4",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
-              "score": "4"
-            },
-            {
-              "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "3"
-            },
-            {
-              "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
-              "score": "3"
-            },
-            {
-              "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "3"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "5"
             }
           ],
           "rank": 3
         },
         {
-          "id": "expert-5",
-          "name": "Експерт 5",
+          "id": "expert-2",
+          "name": "Expert 2",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "name": "Crack in the building (foundation)",
+              "score": "3"
+            },
+            {
+              "id": "damage-2",
+              "name": "Crack in the building (wall)",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "Crack in the building (slab)",
+              "score": "2"
+            },
+            {
+              "id": "damage-4",
+              "name": "Crack in the building (beam)",
+              "score": "2"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "id": "expert-5",
+          "name": "Expert 5",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "Crack in the building (foundation)",
               "score": "2"
             },
             {
               "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
+              "name": "Crack in the building (wall)",
               "score": "3"
             },
             {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
+              "name": "Crack in the building (slab)",
               "score": "3"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
+              "name": "Crack in the building (beam)",
               "score": "1"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "5"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.191"
+          "agreement": "0.133"
         }
       ]
     },
     {
       "data": [
         {
-          "id": "expert-1",
-          "name": "Експерт 1",
+          "id": "expert-2",
+          "name": "Expert 2",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "name": "Crack in the building (foundation)",
               "score": "3"
             },
             {
               "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
-              "score": "3"
+              "name": "Crack in the building (wall)",
+              "score": "4"
             },
             {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
+              "name": "Crack in the building (slab)",
               "score": "2"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
-              "score": "4"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "3"
+              "name": "Crack in the building (beam)",
+              "score": "2"
             }
           ],
           "rank": 2
         },
         {
           "id": "expert-5",
-          "name": "Експерт 5",
+          "name": "Expert 5",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Тріщина в будівлі(цоколь)",
+              "name": "Crack in the building (foundation)",
               "score": "2"
             },
             {
               "id": "damage-2",
-              "name": "Тріщина в будівлі(стіна)",
+              "name": "Crack in the building (wall)",
               "score": "3"
             },
             {
               "id": "damage-3",
-              "name": "Тріщина в будівлі(плита)",
+              "name": "Crack in the building (slab)",
               "score": "3"
             },
             {
               "id": "damage-4",
-              "name": "Тріщина в будівлі(балка)",
+              "name": "Crack in the building (beam)",
               "score": "1"
-            },
-            {
-              "id": "damage-5",
-              "name": "пмлолл",
-              "score": "5"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.170"
+          "agreement": "0.400"
         }
       ]
     }
   ],
   "damageScores": {
     "damage-1": {
-      "name": "Тріщина в будівлі(цоколь)",
+      "name": "Crack in the building (foundation)",
       "scores": [
         3,
         3,
@@ -484,12 +414,12 @@
         2
       ],
       "sum": "13",
-      "vaga": "0.178",
-      "vidhulennya": "-1.600",
-      "quardVidhulennya": "2.560"
+      "vaga": "0.250",
+      "vidhulennya": "0.000",
+      "quardVidhulennya": "0.000"
     },
     "damage-2": {
-      "name": "Тріщина в будівлі(стіна)",
+      "name": "Crack in the building (wall)",
       "scores": [
         3,
         4,
@@ -498,12 +428,12 @@
         3
       ],
       "sum": "15",
-      "vaga": "0.205",
-      "vidhulennya": "0.400",
-      "quardVidhulennya": "0.160"
+      "vaga": "0.288",
+      "vidhulennya": "2.000",
+      "quardVidhulennya": "4.000"
     },
     "damage-3": {
-      "name": "Тріщина в будівлі(плита)",
+      "name": "Crack in the building (slab)",
       "scores": [
         2,
         2,
@@ -512,12 +442,12 @@
         3
       ],
       "sum": "12",
-      "vaga": "0.164",
-      "vidhulennya": "-2.600",
-      "quardVidhulennya": "6.760"
+      "vaga": "0.231",
+      "vidhulennya": "-1.000",
+      "quardVidhulennya": "1.000"
     },
     "damage-4": {
-      "name": "Тріщина в будівлі(балка)",
+      "name": "Crack in the building (beam)",
       "scores": [
         4,
         2,
@@ -526,31 +456,17 @@
         1
       ],
       "sum": "12",
-      "vaga": "0.164",
-      "vidhulennya": "-2.600",
-      "quardVidhulennya": "6.760"
+      "vaga": "0.231",
+      "vidhulennya": "-1.000",
+      "quardVidhulennya": "1.000"
     },
-    "damage-5": {
-      "name": "пмлолл",
-      "scores": [
-        3,
-        3,
-        5,
-        5,
-        5
-      ],
-      "sum": "21",
-      "vaga": "0.288",
-      "vidhulennya": "6.400",
-      "quardVidhulennya": "40.960"
-    },
-    "SumAll": "73.00",
-    "sumQuardVidhulennya": "57.200"
+    "SumAll": "52.00",
+    "sumQuardVidhulennya": "6.000"
   },
   "damageIte": [
     {
       "damage-1": {
-        "name": "Тріщина в будівлі(цоколь)",
+        "name": "Crack in the building (foundation)",
         "scores": [
           3,
           3,
@@ -558,12 +474,12 @@
           2
         ],
         "sum": 12,
-        "vaga": "0.197",
-        "vidhulennya": "-0.200",
-        "quardVidhulennya": "0.040"
+        "vaga": "0.267",
+        "vidhulennya": "0.750",
+        "quardVidhulennya": "0.563"
       },
       "damage-2": {
-        "name": "Тріщина в будівлі(стіна)",
+        "name": "Crack in the building (wall)",
         "scores": [
           3,
           4,
@@ -571,12 +487,12 @@
           3
         ],
         "sum": 13,
-        "vaga": "0.213",
-        "vidhulennya": "0.800",
-        "quardVidhulennya": "0.640"
+        "vaga": "0.289",
+        "vidhulennya": "1.750",
+        "quardVidhulennya": "3.063"
       },
       "damage-3": {
-        "name": "Тріщина в будівлі(плита)",
+        "name": "Crack in the building (slab)",
         "scores": [
           2,
           2,
@@ -584,12 +500,12 @@
           3
         ],
         "sum": 10,
-        "vaga": "0.164",
-        "vidhulennya": "-2.200",
-        "quardVidhulennya": "4.840"
+        "vaga": "0.222",
+        "vidhulennya": "-1.250",
+        "quardVidhulennya": "1.563"
       },
       "damage-4": {
-        "name": "Тріщина в будівлі(балка)",
+        "name": "Crack in the building (beam)",
         "scores": [
           4,
           2,
@@ -597,148 +513,112 @@
           1
         ],
         "sum": 10,
-        "vaga": "0.164",
-        "vidhulennya": "-2.200",
-        "quardVidhulennya": "4.840"
+        "vaga": "0.222",
+        "vidhulennya": "-1.250",
+        "quardVidhulennya": "1.563"
       },
-      "damage-5": {
-        "name": "пмлолл",
-        "scores": [
-          3,
-          3,
-          5,
-          5
-        ],
-        "sum": 16,
-        "vaga": "0.262",
-        "vidhulennya": "3.800",
-        "quardVidhulennya": "14.440"
-      },
-      "SumAll": "61.00",
-      "sumQuardVidhulennya": "24.800"
+      "SumAll": "45.00",
+      "sumQuardVidhulennya": "6.750"
     },
     {
       "damage-1": {
-        "name": "Тріщина в будівлі(цоколь)",
+        "name": "Crack in the building (foundation)",
         "scores": [
           3,
-          4,
+          3,
           2
         ],
-        "sum": 9,
-        "vaga": "0.191",
-        "vidhulennya": "-0.400",
-        "quardVidhulennya": "0.160"
+        "sum": 8,
+        "vaga": "0.250",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
       },
       "damage-2": {
-        "name": "Тріщина в будівлі(стіна)",
+        "name": "Crack in the building (wall)",
         "scores": [
           3,
-          3,
+          4,
           3
         ],
-        "sum": 9,
-        "vaga": "0.191",
-        "vidhulennya": "-0.400",
-        "quardVidhulennya": "0.160"
+        "sum": 10,
+        "vaga": "0.313",
+        "vidhulennya": "2.000",
+        "quardVidhulennya": "4.000"
       },
       "damage-3": {
-        "name": "Тріщина в будівлі(плита)",
+        "name": "Crack in the building (slab)",
         "scores": [
           2,
-          3,
+          2,
           3
         ],
-        "sum": 8,
-        "vaga": "0.170",
-        "vidhulennya": "-1.400",
-        "quardVidhulennya": "1.960"
+        "sum": 7,
+        "vaga": "0.219",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
       },
       "damage-4": {
-        "name": "Тріщина в будівлі(балка)",
+        "name": "Crack in the building (beam)",
         "scores": [
           4,
-          3,
+          2,
           1
         ],
-        "sum": 8,
-        "vaga": "0.170",
-        "vidhulennya": "-1.400",
-        "quardVidhulennya": "1.960"
+        "sum": 7,
+        "vaga": "0.219",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
       },
-      "damage-5": {
-        "name": "пмлолл",
-        "scores": [
-          3,
-          5,
-          5
-        ],
-        "sum": 13,
-        "vaga": "0.277",
-        "vidhulennya": "3.600",
-        "quardVidhulennya": "12.960"
-      },
-      "SumAll": "47.00",
-      "sumQuardVidhulennya": "17.200"
+      "SumAll": "32.00",
+      "sumQuardVidhulennya": "6.000"
     },
     {
       "damage-1": {
-        "name": "Тріщина в будівлі(цоколь)",
+        "name": "Crack in the building (foundation)",
         "scores": [
           3,
           2
         ],
         "sum": 5,
-        "vaga": "0.172",
-        "vidhulennya": "-0.800",
-        "quardVidhulennya": "0.640"
+        "vaga": "0.250",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
       },
       "damage-2": {
-        "name": "Тріщина в будівлі(стіна)",
+        "name": "Crack in the building (wall)",
         "scores": [
-          3,
+          4,
           3
         ],
-        "sum": 6,
-        "vaga": "0.207",
-        "vidhulennya": "0.200",
-        "quardVidhulennya": "0.040"
+        "sum": 7,
+        "vaga": "0.350",
+        "vidhulennya": "2.000",
+        "quardVidhulennya": "4.000"
       },
       "damage-3": {
-        "name": "Тріщина в будівлі(плита)",
+        "name": "Crack in the building (slab)",
         "scores": [
           2,
           3
         ],
         "sum": 5,
-        "vaga": "0.172",
-        "vidhulennya": "-0.800",
-        "quardVidhulennya": "0.640"
+        "vaga": "0.250",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
       },
       "damage-4": {
-        "name": "Тріщина в будівлі(балка)",
+        "name": "Crack in the building (beam)",
         "scores": [
-          4,
+          2,
           1
         ],
-        "sum": 5,
-        "vaga": "0.172",
-        "vidhulennya": "-0.800",
-        "quardVidhulennya": "0.640"
+        "sum": 3,
+        "vaga": "0.150",
+        "vidhulennya": "-2.000",
+        "quardVidhulennya": "4.000"
       },
-      "damage-5": {
-        "name": "пмлолл",
-        "scores": [
-          3,
-          5
-        ],
-        "sum": 8,
-        "vaga": "0.276",
-        "vidhulennya": "2.200",
-        "quardVidhulennya": "4.840"
-      },
-      "SumAll": "29.00",
-      "sumQuardVidhulennya": "6.800"
+      "SumAll": "20.00",
+      "sumQuardVidhulennya": "8.000"
     }
   ]
 }
