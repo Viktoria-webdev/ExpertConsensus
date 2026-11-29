@@ -2,254 +2,752 @@
   "newNormalizedData": [
     {
       "id": "expert-1",
-      "name": "Expert 1",
+      "name": "",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Crack in the building (foundation)",
-          "score": "3"
+          "name": "",
+          "score": "8"
         },
         {
           "id": "damage-2",
-          "name": "Crack in the building (wall)",
-          "score": "3"
+          "name": "",
+          "score": "7"
         },
         {
           "id": "damage-3",
-          "name": "Crack in the building (slab)",
-          "score": "2"
+          "name": "",
+          "score": "7"
         },
         {
           "id": "damage-4",
-          "name": "Crack in the building (beam)",
-          "score": "4"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "id": "expert-2",
-      "name": "Expert 2",
-      "damages": [
-        {
-          "id": "damage-1",
-          "name": "Crack in the building (foundation)",
-          "score": "3"
+          "name": "",
+          "score": "7"
         },
         {
-          "id": "damage-2",
-          "name": "Crack in the building (wall)",
-          "score": "4"
-        },
-        {
-          "id": "damage-3",
-          "name": "Crack in the building (slab)",
-          "score": "2"
-        },
-        {
-          "id": "damage-4",
-          "name": "Crack in the building (beam)",
-          "score": "2"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "id": "expert-3",
-      "name": "Expert 3",
-      "damages": [
-        {
-          "id": "damage-1",
-          "name": "Crack in the building (foundation)",
+          "id": "damage-5",
+          "name": "",
           "score": "1"
         },
         {
-          "id": "damage-2",
-          "name": "Crack in the building (wall)",
-          "score": "2"
+          "id": "damage-6",
+          "name": "",
+          "score": "6"
         },
         {
-          "id": "damage-3",
-          "name": "Crack in the building (slab)",
-          "score": "2"
+          "id": "damage-7",
+          "name": "",
+          "score": "7"
         },
         {
-          "id": "damage-4",
-          "name": "Crack in the building (beam)",
-          "score": "2"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "id": "expert-4",
-      "name": "Expert 4",
-      "damages": [
-        {
-          "id": "damage-1",
-          "name": "Crack in the building (foundation)",
-          "score": "4"
+          "id": "damage-8",
+          "name": "",
+          "score": "10"
         },
         {
-          "id": "damage-2",
-          "name": "Crack in the building (wall)",
-          "score": "3"
+          "id": "damage-9",
+          "name": "",
+          "score": "7"
         },
         {
-          "id": "damage-3",
-          "name": "Crack in the building (slab)",
-          "score": "3"
-        },
-        {
-          "id": "damage-4",
-          "name": "Crack in the building (beam)",
-          "score": "3"
+          "id": "damage-10",
+          "name": "",
+          "score": "7"
         }
       ],
       "rank": 4
     },
     {
-      "id": "expert-5",
-      "name": "Expert 5",
+      "id": "expert-2",
+      "name": "",
       "damages": [
         {
           "id": "damage-1",
-          "name": "Crack in the building (foundation)",
-          "score": "2"
-        },
-        {
-          "id": "damage-2",
-          "name": "Crack in the building (wall)",
+          "name": "",
           "score": "3"
         },
         {
+          "id": "damage-2",
+          "name": "",
+          "score": "5"
+        },
+        {
           "id": "damage-3",
-          "name": "Crack in the building (slab)",
+          "name": "",
           "score": "3"
         },
         {
           "id": "damage-4",
-          "name": "Crack in the building (beam)",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-5",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-6",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-7",
+          "name": "",
+          "score": "4"
+        },
+        {
+          "id": "damage-8",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-9",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-10",
+          "name": "",
+          "score": "10"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "expert-3",
+      "name": "",
+      "damages": [
+        {
+          "id": "damage-1",
+          "name": "",
+          "score": "9"
+        },
+        {
+          "id": "damage-2",
+          "name": "",
+          "score": "9"
+        },
+        {
+          "id": "damage-3",
+          "name": "",
+          "score": "2"
+        },
+        {
+          "id": "damage-4",
+          "name": "",
+          "score": "2"
+        },
+        {
+          "id": "damage-5",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-6",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-7",
+          "name": "",
+          "score": "2"
+        },
+        {
+          "id": "damage-8",
+          "name": "",
+          "score": "9"
+        },
+        {
+          "id": "damage-9",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-10",
+          "name": "",
+          "score": "5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": "expert-4",
+      "name": "",
+      "damages": [
+        {
+          "id": "damage-1",
+          "name": "",
+          "score": "7"
+        },
+        {
+          "id": "damage-2",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-3",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-4",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-5",
+          "name": "",
+          "score": "4"
+        },
+        {
+          "id": "damage-6",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-7",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-8",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-9",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-10",
+          "name": "",
+          "score": "4"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "expert-5",
+      "name": "",
+      "damages": [
+        {
+          "id": "damage-1",
+          "name": "",
           "score": "1"
+        },
+        {
+          "id": "damage-2",
+          "name": "",
+          "score": "4"
+        },
+        {
+          "id": "damage-3",
+          "name": "",
+          "score": "10"
+        },
+        {
+          "id": "damage-4",
+          "name": "",
+          "score": "9"
+        },
+        {
+          "id": "damage-5",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-6",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-7",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-8",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-9",
+          "name": "",
+          "score": "4"
+        },
+        {
+          "id": "damage-10",
+          "name": "",
+          "score": "3"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "expert-6",
+      "name": "",
+      "damages": [
+        {
+          "id": "damage-1",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-2",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-3",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-4",
+          "name": "",
+          "score": "7"
+        },
+        {
+          "id": "damage-5",
+          "name": "",
+          "score": "7"
+        },
+        {
+          "id": "damage-6",
+          "name": "",
+          "score": "7"
+        },
+        {
+          "id": "damage-7",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-8",
+          "name": "",
+          "score": "3"
+        },
+        {
+          "id": "damage-9",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-10",
+          "name": "",
+          "score": "8"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "expert-7",
+      "name": "",
+      "damages": [
+        {
+          "id": "damage-1",
+          "name": "",
+          "score": "4"
+        },
+        {
+          "id": "damage-2",
+          "name": "",
+          "score": "4"
+        },
+        {
+          "id": "damage-3",
+          "name": "",
+          "score": "8"
+        },
+        {
+          "id": "damage-4",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-5",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-6",
+          "name": "",
+          "score": "5"
+        },
+        {
+          "id": "damage-7",
+          "name": "",
+          "score": "9"
+        },
+        {
+          "id": "damage-8",
+          "name": "",
+          "score": "6"
+        },
+        {
+          "id": "damage-9",
+          "name": "",
+          "score": "7"
+        },
+        {
+          "id": "damage-10",
+          "name": "",
+          "score": "6"
         }
       ],
       "rank": 1
     },
     {
-      "agreement": "0.048"
+      "agreement": "0.009"
     },
     {
       "data": [
         {
           "id": "expert-1",
-          "name": "Expert 1",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "3"
+              "name": "",
+              "score": "8"
             },
             {
               "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "3"
+              "name": "",
+              "score": "7"
             },
             {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "2"
+              "name": "",
+              "score": "7"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "4"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "id": "expert-2",
-          "name": "Expert 2",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "3"
+              "name": "",
+              "score": "7"
             },
             {
-              "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "4"
+              "id": "damage-5",
+              "name": "",
+              "score": "1"
             },
             {
-              "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "2"
+              "id": "damage-6",
+              "name": "",
+              "score": "6"
             },
             {
-              "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "2"
-            }
-          ],
-          "rank": 2
-        },
-        {
-          "id": "expert-4",
-          "name": "Expert 4",
-          "damages": [
-            {
-              "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "4"
+              "id": "damage-7",
+              "name": "",
+              "score": "7"
             },
             {
-              "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "3"
+              "id": "damage-8",
+              "name": "",
+              "score": "10"
             },
             {
-              "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "3"
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
             },
             {
-              "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "3"
+              "id": "damage-10",
+              "name": "",
+              "score": "7"
             }
           ],
           "rank": 4
         },
         {
-          "id": "expert-5",
-          "name": "Expert 5",
+          "id": "expert-2",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "2"
-            },
-            {
-              "id": "damage-2",
-              "name": "Crack in the building (wall)",
+              "name": "",
               "score": "3"
             },
             {
+              "id": "damage-2",
+              "name": "",
+              "score": "5"
+            },
+            {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
+              "name": "",
               "score": "3"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "10"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "id": "expert-4",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "4"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "id": "expert-5",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
               "score": "1"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "10"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "9"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "3"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "id": "expert-6",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "8"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "id": "expert-7",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "9"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "6"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.084"
+          "agreement": "0.045"
         }
       ]
     },
@@ -257,368 +755,1663 @@
       "data": [
         {
           "id": "expert-1",
-          "name": "Expert 1",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "3"
+              "name": "",
+              "score": "8"
             },
             {
               "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "3"
+              "name": "",
+              "score": "7"
             },
             {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "2"
+              "name": "",
+              "score": "7"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "4"
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "1"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "10"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "7"
             }
           ],
-          "rank": 3
+          "rank": 4
         },
         {
           "id": "expert-2",
-          "name": "Expert 2",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
+              "name": "",
               "score": "3"
             },
             {
               "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "4"
+              "name": "",
+              "score": "5"
             },
             {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "2"
+              "name": "",
+              "score": "3"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "2"
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "10"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "id": "expert-4",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "4"
             }
           ],
           "rank": 2
         },
         {
-          "id": "expert-5",
-          "name": "Expert 5",
+          "id": "expert-6",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "2"
+              "name": "",
+              "score": "6"
             },
             {
               "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "3"
+              "name": "",
+              "score": "8"
             },
             {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "3"
+              "name": "",
+              "score": "5"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "1"
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "8"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "id": "expert-7",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "9"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "6"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.133"
+          "agreement": "0.032"
         }
       ]
     },
     {
       "data": [
         {
-          "id": "expert-2",
-          "name": "Expert 2",
+          "id": "expert-1",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "3"
+              "name": "",
+              "score": "8"
             },
             {
               "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "4"
+              "name": "",
+              "score": "7"
             },
             {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "2"
+              "name": "",
+              "score": "7"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "2"
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "1"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "10"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "7"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "id": "expert-4",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "4"
             }
           ],
           "rank": 2
         },
         {
-          "id": "expert-5",
-          "name": "Expert 5",
+          "id": "expert-6",
+          "name": "",
           "damages": [
             {
               "id": "damage-1",
-              "name": "Crack in the building (foundation)",
-              "score": "2"
+              "name": "",
+              "score": "6"
             },
             {
               "id": "damage-2",
-              "name": "Crack in the building (wall)",
-              "score": "3"
+              "name": "",
+              "score": "8"
             },
             {
               "id": "damage-3",
-              "name": "Crack in the building (slab)",
-              "score": "3"
+              "name": "",
+              "score": "5"
             },
             {
               "id": "damage-4",
-              "name": "Crack in the building (beam)",
-              "score": "1"
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "8"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "id": "expert-7",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "9"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "6"
             }
           ],
           "rank": 1
         },
         {
-          "agreement": "0.400"
+          "agreement": "0.043"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "id": "expert-4",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "4"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "id": "expert-6",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "8"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "id": "expert-7",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "9"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "6"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "agreement": "0.037"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "id": "expert-4",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "3"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "4"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "id": "expert-7",
+          "name": "",
+          "damages": [
+            {
+              "id": "damage-1",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-2",
+              "name": "",
+              "score": "4"
+            },
+            {
+              "id": "damage-3",
+              "name": "",
+              "score": "8"
+            },
+            {
+              "id": "damage-4",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-5",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-6",
+              "name": "",
+              "score": "5"
+            },
+            {
+              "id": "damage-7",
+              "name": "",
+              "score": "9"
+            },
+            {
+              "id": "damage-8",
+              "name": "",
+              "score": "6"
+            },
+            {
+              "id": "damage-9",
+              "name": "",
+              "score": "7"
+            },
+            {
+              "id": "damage-10",
+              "name": "",
+              "score": "6"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "agreement": "0.200"
         }
       ]
     }
   ],
   "damageScores": {
     "damage-1": {
-      "name": "Crack in the building (foundation)",
+      "name": "",
       "scores": [
+        8,
         3,
-        3,
+        9,
+        7,
         1,
-        4,
-        2
+        6,
+        4
       ],
-      "sum": "13",
-      "vaga": "0.250",
+      "sum": "38",
+      "vaga": "0.095",
+      "vidhulennya": "-2.000",
+      "quardVidhulennya": "4.000"
+    },
+    "damage-2": {
+      "name": "",
+      "scores": [
+        7,
+        5,
+        9,
+        3,
+        4,
+        8,
+        4
+      ],
+      "sum": "40",
+      "vaga": "0.100",
       "vidhulennya": "0.000",
       "quardVidhulennya": "0.000"
     },
-    "damage-2": {
-      "name": "Crack in the building (wall)",
-      "scores": [
-        3,
-        4,
-        2,
-        3,
-        3
-      ],
-      "sum": "15",
-      "vaga": "0.288",
-      "vidhulennya": "2.000",
-      "quardVidhulennya": "4.000"
-    },
     "damage-3": {
-      "name": "Crack in the building (slab)",
+      "name": "",
       "scores": [
-        2,
-        2,
-        2,
+        7,
         3,
-        3
+        2,
+        6,
+        10,
+        5,
+        8
       ],
-      "sum": "12",
-      "vaga": "0.231",
-      "vidhulennya": "-1.000",
+      "sum": "41",
+      "vaga": "0.102",
+      "vidhulennya": "1.000",
       "quardVidhulennya": "1.000"
     },
     "damage-4": {
-      "name": "Crack in the building (beam)",
+      "name": "",
       "scores": [
+        7,
+        3,
+        2,
+        5,
+        9,
+        7,
+        5
+      ],
+      "sum": "38",
+      "vaga": "0.095",
+      "vidhulennya": "-2.000",
+      "quardVidhulennya": "4.000"
+    },
+    "damage-5": {
+      "name": "",
+      "scores": [
+        1,
+        8,
+        6,
+        4,
+        5,
+        7,
+        6
+      ],
+      "sum": "37",
+      "vaga": "0.092",
+      "vidhulennya": "-3.000",
+      "quardVidhulennya": "9.000"
+    },
+    "damage-6": {
+      "name": "",
+      "scores": [
+        6,
+        6,
+        8,
+        5,
+        3,
+        7,
+        5
+      ],
+      "sum": "40",
+      "vaga": "0.100",
+      "vidhulennya": "0.000",
+      "quardVidhulennya": "0.000"
+    },
+    "damage-7": {
+      "name": "",
+      "scores": [
+        7,
         4,
         2,
-        2,
+        8,
+        8,
         3,
-        1
+        9
       ],
-      "sum": "12",
-      "vaga": "0.231",
+      "sum": "41",
+      "vaga": "0.102",
+      "vidhulennya": "1.000",
+      "quardVidhulennya": "1.000"
+    },
+    "damage-8": {
+      "name": "",
+      "scores": [
+        10,
+        3,
+        9,
+        5,
+        3,
+        3,
+        6
+      ],
+      "sum": "39",
+      "vaga": "0.098",
       "vidhulennya": "-1.000",
       "quardVidhulennya": "1.000"
     },
-    "SumAll": "52.00",
-    "sumQuardVidhulennya": "6.000"
+    "damage-9": {
+      "name": "",
+      "scores": [
+        7,
+        6,
+        8,
+        3,
+        4,
+        8,
+        7
+      ],
+      "sum": "43",
+      "vaga": "0.107",
+      "vidhulennya": "3.000",
+      "quardVidhulennya": "9.000"
+    },
+    "damage-10": {
+      "name": "",
+      "scores": [
+        7,
+        10,
+        5,
+        4,
+        3,
+        8,
+        6
+      ],
+      "sum": "43",
+      "vaga": "0.107",
+      "vidhulennya": "3.000",
+      "quardVidhulennya": "9.000"
+    },
+    "SumAll": "400.00",
+    "sumQuardVidhulennya": "38.000"
   },
   "damageIte": [
     {
       "damage-1": {
-        "name": "Crack in the building (foundation)",
+        "name": "",
         "scores": [
+          8,
           3,
-          3,
-          4,
-          2
+          7,
+          1,
+          6,
+          4
         ],
-        "sum": 12,
-        "vaga": "0.267",
-        "vidhulennya": "0.750",
-        "quardVidhulennya": "0.563"
+        "sum": 29,
+        "vaga": "0.085",
+        "vidhulennya": "-5.000",
+        "quardVidhulennya": "25.000"
       },
       "damage-2": {
-        "name": "Crack in the building (wall)",
+        "name": "",
         "scores": [
+          7,
+          5,
           3,
           4,
-          3,
-          3
+          8,
+          4
         ],
-        "sum": 13,
-        "vaga": "0.289",
-        "vidhulennya": "1.750",
-        "quardVidhulennya": "3.063"
+        "sum": 31,
+        "vaga": "0.091",
+        "vidhulennya": "-3.000",
+        "quardVidhulennya": "9.000"
       },
       "damage-3": {
-        "name": "Crack in the building (slab)",
+        "name": "",
         "scores": [
-          2,
-          2,
+          7,
           3,
-          3
+          6,
+          10,
+          5,
+          8
         ],
-        "sum": 10,
-        "vaga": "0.222",
-        "vidhulennya": "-1.250",
-        "quardVidhulennya": "1.563"
+        "sum": 39,
+        "vaga": "0.115",
+        "vidhulennya": "5.000",
+        "quardVidhulennya": "25.000"
       },
       "damage-4": {
-        "name": "Crack in the building (beam)",
+        "name": "",
         "scores": [
-          4,
-          2,
+          7,
           3,
-          1
+          5,
+          9,
+          7,
+          5
         ],
-        "sum": 10,
-        "vaga": "0.222",
-        "vidhulennya": "-1.250",
-        "quardVidhulennya": "1.563"
-      },
-      "SumAll": "45.00",
-      "sumQuardVidhulennya": "6.750"
-    },
-    {
-      "damage-1": {
-        "name": "Crack in the building (foundation)",
-        "scores": [
-          3,
-          3,
-          2
-        ],
-        "sum": 8,
-        "vaga": "0.250",
-        "vidhulennya": "0.000",
-        "quardVidhulennya": "0.000"
-      },
-      "damage-2": {
-        "name": "Crack in the building (wall)",
-        "scores": [
-          3,
-          4,
-          3
-        ],
-        "sum": 10,
-        "vaga": "0.313",
+        "sum": 36,
+        "vaga": "0.106",
         "vidhulennya": "2.000",
         "quardVidhulennya": "4.000"
       },
-      "damage-3": {
-        "name": "Crack in the building (slab)",
+      "damage-5": {
+        "name": "",
         "scores": [
-          2,
-          2,
-          3
-        ],
-        "sum": 7,
-        "vaga": "0.219",
-        "vidhulennya": "-1.000",
-        "quardVidhulennya": "1.000"
-      },
-      "damage-4": {
-        "name": "Crack in the building (beam)",
-        "scores": [
+          1,
+          8,
           4,
-          2,
-          1
+          5,
+          7,
+          6
         ],
-        "sum": 7,
-        "vaga": "0.219",
-        "vidhulennya": "-1.000",
-        "quardVidhulennya": "1.000"
+        "sum": 31,
+        "vaga": "0.091",
+        "vidhulennya": "-3.000",
+        "quardVidhulennya": "9.000"
       },
-      "SumAll": "32.00",
-      "sumQuardVidhulennya": "6.000"
-    },
-    {
-      "damage-1": {
-        "name": "Crack in the building (foundation)",
+      "damage-6": {
+        "name": "",
         "scores": [
+          6,
+          6,
+          5,
           3,
-          2
+          7,
+          5
         ],
-        "sum": 5,
-        "vaga": "0.250",
-        "vidhulennya": "0.000",
-        "quardVidhulennya": "0.000"
-      },
-      "damage-2": {
-        "name": "Crack in the building (wall)",
-        "scores": [
-          4,
-          3
-        ],
-        "sum": 7,
-        "vaga": "0.350",
-        "vidhulennya": "2.000",
-        "quardVidhulennya": "4.000"
-      },
-      "damage-3": {
-        "name": "Crack in the building (slab)",
-        "scores": [
-          2,
-          3
-        ],
-        "sum": 5,
-        "vaga": "0.250",
-        "vidhulennya": "0.000",
-        "quardVidhulennya": "0.000"
-      },
-      "damage-4": {
-        "name": "Crack in the building (beam)",
-        "scores": [
-          2,
-          1
-        ],
-        "sum": 3,
-        "vaga": "0.150",
+        "sum": 32,
+        "vaga": "0.094",
         "vidhulennya": "-2.000",
         "quardVidhulennya": "4.000"
       },
-      "SumAll": "20.00",
-      "sumQuardVidhulennya": "8.000"
+      "damage-7": {
+        "name": "",
+        "scores": [
+          7,
+          4,
+          8,
+          8,
+          3,
+          9
+        ],
+        "sum": 39,
+        "vaga": "0.115",
+        "vidhulennya": "5.000",
+        "quardVidhulennya": "25.000"
+      },
+      "damage-8": {
+        "name": "",
+        "scores": [
+          10,
+          3,
+          5,
+          3,
+          3,
+          6
+        ],
+        "sum": 30,
+        "vaga": "0.088",
+        "vidhulennya": "-4.000",
+        "quardVidhulennya": "16.000"
+      },
+      "damage-9": {
+        "name": "",
+        "scores": [
+          7,
+          6,
+          3,
+          4,
+          8,
+          7
+        ],
+        "sum": 35,
+        "vaga": "0.103",
+        "vidhulennya": "1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "damage-10": {
+        "name": "",
+        "scores": [
+          7,
+          10,
+          4,
+          3,
+          8,
+          6
+        ],
+        "sum": 38,
+        "vaga": "0.112",
+        "vidhulennya": "4.000",
+        "quardVidhulennya": "16.000"
+      },
+      "SumAll": "340.00",
+      "sumQuardVidhulennya": "134.000"
+    },
+    {
+      "damage-1": {
+        "name": "",
+        "scores": [
+          8,
+          3,
+          7,
+          6,
+          4
+        ],
+        "sum": 28,
+        "vaga": "0.097",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "damage-2": {
+        "name": "",
+        "scores": [
+          7,
+          5,
+          3,
+          8,
+          4
+        ],
+        "sum": 27,
+        "vaga": "0.093",
+        "vidhulennya": "-2.000",
+        "quardVidhulennya": "4.000"
+      },
+      "damage-3": {
+        "name": "",
+        "scores": [
+          7,
+          3,
+          6,
+          5,
+          8
+        ],
+        "sum": 29,
+        "vaga": "0.100",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
+      },
+      "damage-4": {
+        "name": "",
+        "scores": [
+          7,
+          3,
+          5,
+          7,
+          5
+        ],
+        "sum": 27,
+        "vaga": "0.093",
+        "vidhulennya": "-2.000",
+        "quardVidhulennya": "4.000"
+      },
+      "damage-5": {
+        "name": "",
+        "scores": [
+          1,
+          8,
+          4,
+          7,
+          6
+        ],
+        "sum": 26,
+        "vaga": "0.090",
+        "vidhulennya": "-3.000",
+        "quardVidhulennya": "9.000"
+      },
+      "damage-6": {
+        "name": "",
+        "scores": [
+          6,
+          6,
+          5,
+          7,
+          5
+        ],
+        "sum": 29,
+        "vaga": "0.100",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
+      },
+      "damage-7": {
+        "name": "",
+        "scores": [
+          7,
+          4,
+          8,
+          3,
+          9
+        ],
+        "sum": 31,
+        "vaga": "0.107",
+        "vidhulennya": "2.000",
+        "quardVidhulennya": "4.000"
+      },
+      "damage-8": {
+        "name": "",
+        "scores": [
+          10,
+          3,
+          5,
+          3,
+          6
+        ],
+        "sum": 27,
+        "vaga": "0.093",
+        "vidhulennya": "-2.000",
+        "quardVidhulennya": "4.000"
+      },
+      "damage-9": {
+        "name": "",
+        "scores": [
+          7,
+          6,
+          3,
+          8,
+          7
+        ],
+        "sum": 31,
+        "vaga": "0.107",
+        "vidhulennya": "2.000",
+        "quardVidhulennya": "4.000"
+      },
+      "damage-10": {
+        "name": "",
+        "scores": [
+          7,
+          10,
+          4,
+          8,
+          6
+        ],
+        "sum": 35,
+        "vaga": "0.121",
+        "vidhulennya": "6.000",
+        "quardVidhulennya": "36.000"
+      },
+      "SumAll": "290.00",
+      "sumQuardVidhulennya": "66.000"
+    },
+    {
+      "damage-1": {
+        "name": "",
+        "scores": [
+          8,
+          7,
+          6,
+          4
+        ],
+        "sum": 25,
+        "vaga": "0.105",
+        "vidhulennya": "1.100",
+        "quardVidhulennya": "1.210"
+      },
+      "damage-2": {
+        "name": "",
+        "scores": [
+          7,
+          3,
+          8,
+          4
+        ],
+        "sum": 22,
+        "vaga": "0.092",
+        "vidhulennya": "-1.900",
+        "quardVidhulennya": "3.610"
+      },
+      "damage-3": {
+        "name": "",
+        "scores": [
+          7,
+          6,
+          5,
+          8
+        ],
+        "sum": 26,
+        "vaga": "0.109",
+        "vidhulennya": "2.100",
+        "quardVidhulennya": "4.410"
+      },
+      "damage-4": {
+        "name": "",
+        "scores": [
+          7,
+          5,
+          7,
+          5
+        ],
+        "sum": 24,
+        "vaga": "0.100",
+        "vidhulennya": "0.100",
+        "quardVidhulennya": "0.010"
+      },
+      "damage-5": {
+        "name": "",
+        "scores": [
+          1,
+          4,
+          7,
+          6
+        ],
+        "sum": 18,
+        "vaga": "0.075",
+        "vidhulennya": "-5.900",
+        "quardVidhulennya": "34.810"
+      },
+      "damage-6": {
+        "name": "",
+        "scores": [
+          6,
+          5,
+          7,
+          5
+        ],
+        "sum": 23,
+        "vaga": "0.096",
+        "vidhulennya": "-0.900",
+        "quardVidhulennya": "0.810"
+      },
+      "damage-7": {
+        "name": "",
+        "scores": [
+          7,
+          8,
+          3,
+          9
+        ],
+        "sum": 27,
+        "vaga": "0.113",
+        "vidhulennya": "3.100",
+        "quardVidhulennya": "9.610"
+      },
+      "damage-8": {
+        "name": "",
+        "scores": [
+          10,
+          5,
+          3,
+          6
+        ],
+        "sum": 24,
+        "vaga": "0.100",
+        "vidhulennya": "0.100",
+        "quardVidhulennya": "0.010"
+      },
+      "damage-9": {
+        "name": "",
+        "scores": [
+          7,
+          3,
+          8,
+          7
+        ],
+        "sum": 25,
+        "vaga": "0.105",
+        "vidhulennya": "1.100",
+        "quardVidhulennya": "1.210"
+      },
+      "damage-10": {
+        "name": "",
+        "scores": [
+          7,
+          4,
+          8,
+          6
+        ],
+        "sum": 25,
+        "vaga": "0.105",
+        "vidhulennya": "1.100",
+        "quardVidhulennya": "1.210"
+      },
+      "SumAll": "239.00",
+      "sumQuardVidhulennya": "56.900"
+    },
+    {
+      "damage-1": {
+        "name": "",
+        "scores": [
+          7,
+          6,
+          4
+        ],
+        "sum": 17,
+        "vaga": "0.099",
+        "vidhulennya": "-0.200",
+        "quardVidhulennya": "0.040"
+      },
+      "damage-2": {
+        "name": "",
+        "scores": [
+          3,
+          8,
+          4
+        ],
+        "sum": 15,
+        "vaga": "0.087",
+        "vidhulennya": "-2.200",
+        "quardVidhulennya": "4.840"
+      },
+      "damage-3": {
+        "name": "",
+        "scores": [
+          6,
+          5,
+          8
+        ],
+        "sum": 19,
+        "vaga": "0.110",
+        "vidhulennya": "1.800",
+        "quardVidhulennya": "3.240"
+      },
+      "damage-4": {
+        "name": "",
+        "scores": [
+          5,
+          7,
+          5
+        ],
+        "sum": 17,
+        "vaga": "0.099",
+        "vidhulennya": "-0.200",
+        "quardVidhulennya": "0.040"
+      },
+      "damage-5": {
+        "name": "",
+        "scores": [
+          4,
+          7,
+          6
+        ],
+        "sum": 17,
+        "vaga": "0.099",
+        "vidhulennya": "-0.200",
+        "quardVidhulennya": "0.040"
+      },
+      "damage-6": {
+        "name": "",
+        "scores": [
+          5,
+          7,
+          5
+        ],
+        "sum": 17,
+        "vaga": "0.099",
+        "vidhulennya": "-0.200",
+        "quardVidhulennya": "0.040"
+      },
+      "damage-7": {
+        "name": "",
+        "scores": [
+          8,
+          3,
+          9
+        ],
+        "sum": 20,
+        "vaga": "0.116",
+        "vidhulennya": "2.800",
+        "quardVidhulennya": "7.840"
+      },
+      "damage-8": {
+        "name": "",
+        "scores": [
+          5,
+          3,
+          6
+        ],
+        "sum": 14,
+        "vaga": "0.081",
+        "vidhulennya": "-3.200",
+        "quardVidhulennya": "10.240"
+      },
+      "damage-9": {
+        "name": "",
+        "scores": [
+          3,
+          8,
+          7
+        ],
+        "sum": 18,
+        "vaga": "0.105",
+        "vidhulennya": "0.800",
+        "quardVidhulennya": "0.640"
+      },
+      "damage-10": {
+        "name": "",
+        "scores": [
+          4,
+          8,
+          6
+        ],
+        "sum": 18,
+        "vaga": "0.105",
+        "vidhulennya": "0.800",
+        "quardVidhulennya": "0.640"
+      },
+      "SumAll": "172.00",
+      "sumQuardVidhulennya": "27.600"
+    },
+    {
+      "damage-1": {
+        "name": "",
+        "scores": [
+          7,
+          4
+        ],
+        "sum": 11,
+        "vaga": "0.100",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
+      },
+      "damage-2": {
+        "name": "",
+        "scores": [
+          3,
+          4
+        ],
+        "sum": 7,
+        "vaga": "0.064",
+        "vidhulennya": "-4.000",
+        "quardVidhulennya": "16.000"
+      },
+      "damage-3": {
+        "name": "",
+        "scores": [
+          6,
+          8
+        ],
+        "sum": 14,
+        "vaga": "0.127",
+        "vidhulennya": "3.000",
+        "quardVidhulennya": "9.000"
+      },
+      "damage-4": {
+        "name": "",
+        "scores": [
+          5,
+          5
+        ],
+        "sum": 10,
+        "vaga": "0.091",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "damage-5": {
+        "name": "",
+        "scores": [
+          4,
+          6
+        ],
+        "sum": 10,
+        "vaga": "0.091",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "damage-6": {
+        "name": "",
+        "scores": [
+          5,
+          5
+        ],
+        "sum": 10,
+        "vaga": "0.091",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "damage-7": {
+        "name": "",
+        "scores": [
+          8,
+          9
+        ],
+        "sum": 17,
+        "vaga": "0.155",
+        "vidhulennya": "6.000",
+        "quardVidhulennya": "36.000"
+      },
+      "damage-8": {
+        "name": "",
+        "scores": [
+          5,
+          6
+        ],
+        "sum": 11,
+        "vaga": "0.100",
+        "vidhulennya": "0.000",
+        "quardVidhulennya": "0.000"
+      },
+      "damage-9": {
+        "name": "",
+        "scores": [
+          3,
+          7
+        ],
+        "sum": 10,
+        "vaga": "0.091",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "damage-10": {
+        "name": "",
+        "scores": [
+          4,
+          6
+        ],
+        "sum": 10,
+        "vaga": "0.091",
+        "vidhulennya": "-1.000",
+        "quardVidhulennya": "1.000"
+      },
+      "SumAll": "110.00",
+      "sumQuardVidhulennya": "66.000"
     }
   ]
 }

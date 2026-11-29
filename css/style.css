@@ -124,8 +124,8 @@ button {
     flex-direction: column;
 }
 .info__table {
-    background: url("../icons/wave2.svg") bottom no-repeat;
-    height: 100%;
+    background: url("/icons/wave2.svg") bottom no-repeat;
+    min-height: 100vh;
 }
 .tables {
     padding-top: 70px;
